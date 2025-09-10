@@ -1,0 +1,23 @@
+{
+  "name": "@tedckh/create-nextjs-boilerplate",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "bin": {
+    "create-nextjs-boilerplate": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tedckh/create-nextjs-boilerplate-cli.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tedckh/create-nextjs-boilerplate-cli/issues"
+  },
+  "homepage": "https://github.com/tedckh/create-nextjs-boilerplate-cli#readme"
+}
